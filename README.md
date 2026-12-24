@@ -1,11 +1,9 @@
-<h1 align="center">Hi 👋, I'm Lakshan Siriwardhana</h1>
-<h3 align="center">Cybersecurity Expert | Cloud Security | AI & Data Engineering Enthusiast | Network Admin Specialist</h3>
+<h1 align="center">Hi, I'm Lakshan Siriwardhana</h1>
+<h3 align="center">Cybersecurity Professional | Cloud Security Engineer | Network Engineer | AI & Data Engineering Enthusiast  </h3>
 
-- 🌱 I’m currently learning **Masters of Science Degree, in Artificial Intelligence and Data Engineering.**
-
-- 💬 Ask me about **Cybersecurity, Machine Learning and AI**
-
-- 📫 How to reach me **lakshansiriwardhana@yahoo.com**
+- I’m currently learning **Masters of Science Degree, in Artificial Intelligence and Data Engineering.**
+- Ask me about **Cybersecurity, Machine Learning and AI**
+- How to reach me **lakshansiriwardhana@yahoo.com**
 
 <h3 align="left">Connect with me:</h3>
 <p align="left">
